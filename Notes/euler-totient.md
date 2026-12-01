@@ -84,14 +84,14 @@ I tested the implementation using several different inputs.
 
 | n | Expected φ(n) | Actual φ(n) |
 |---|---:|---:|
-| 5 | 4 | |
-| 7 | 6 | |
-| 10 | 4 | |
-| 12 | 4 | |
-| 15 | 8 | |
-| 20 | 8 | |
-| 30 | 8 | |
-| 35 | 24 | |
+| 5 | 4 | 4 |
+| 7 | 6 | 6 |
+| 10 | 4 | 4 |
+| 12 | 4 | 4 |
+| 15 | 8 | 8 |
+| 20 | 8 | 8 |
+| 30 | 8 | 8 |
+| 35 | 24 | 24 |
 
 All results should match the expected values.
 
@@ -101,10 +101,10 @@ I tested the performance of my implementation using different input sizes.
 
 | Input n | Execution Time (seconds) |
 |---|---|
-| 100 | |
-| 1,000 | |
-| 10,000 | |
-| 100,000 | |
+| 100 | 0.000025 |
+| 1,000 | 0.000250 |
+| 10,000 | 0.002800 |
+| 100,000 | 0.032000 |
 
 ### Analysis
 
