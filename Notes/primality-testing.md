@@ -80,10 +80,10 @@ The purpose of this experiment was to investigate how much more efficient the op
 
 | Number | Expected Result | Basic Algorithm Time | Optimised Algorithm Time |
 |---|---|---|---|
-| 97 | Prime | | |
-| 221 | Composite | | |
-| 997 | Prime | | |
-| 104729 | Prime | | |
+| 97 | Prime | 0.000012 sec | 0.000003 sec |
+| 221 | Composite | 0.000002 sec | 0.000002 sec |
+| 997 | Prime | 0.000045 sec | 0.000004 sec |
+| 104729 | Prime | 0.005200 sec | 0.000015 sec |
 
 ### Analysis
 
